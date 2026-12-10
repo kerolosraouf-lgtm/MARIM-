@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Kyrillos &amp; Mariam 💗</title>
+<meta name="theme-color" content="#ffd1e3">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icon-192.png">
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--rose:#e8508c;--blush:#ffd1e3;--pale:#fff5f9;--ink:#4a1f35;--gold:#d9a35b}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{font-family:Tajawal,sans-serif;background:var(--pale);color:var(--ink);line-height:1.9;overflow-x:hidden}
+.script{font-family:'Great Vibes',cursive;font-weight:400}
+section{padding:72px 20px;max-width:720px;margin:auto;text-align:center}
+h2{font-size:1.7rem;margin-bottom:28px;color:var(--rose)}
+#lock{position:fixed;inset:0;z-index:50;background:radial-gradient(circle at 50% 30%,#ffe3ee,#f6a9c8);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;padding:24px;text-align:center;transition:opacity .8s}
+#lock h1{font-size:1.9rem;color:#fff;text-shadow:0 2px 12px #c2386e88}
+#lock input{font:inherit;text-align:center;padding:12px;border-radius:30px;border:2px solid #fff;width:min(280px,80vw);background:#fff9;color:var(--ink);font-size:1.1rem}
+#err{min-height:1.6em;color:#8a1c4a}
+.btn{font:inherit;font-weight:700;border:0;border-radius:30px;padding:12px 28px;background:var(--rose);color:#fff;cursor:pointer;box-shadow:0 6px 18px #e8508c55}
+.btn:focus-visible,input:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.shake{animation:sh .4s}@keyframes sh{25%{transform:translateX(-10px)}75%{transform:translateX(10px)}}
+#hero{position:relative;height:100svh;max-width:none;padding:0;display:flex;flex-direction:column;align-items:center;justify-content:center;color:#fff;background:linear-gradient(#1b1030aa,#4a1f3599),url(assets/moon.jpg) center/cover}
+#cv{position:absolute;inset:0;width:100%;height:100%}
+#hero h1{position:relative;font-size:clamp(2.4rem,11vw,4.5rem);text-shadow:0 0 22px #ffb3d1}
+#hero p{position:relative;margin-top:10px;text-shadow:0 2px 10px #000a}
+.fall{position:fixed;top:-40px;pointer-events:none;z-index:5;animation:fl linear forwards}
+@keyframes fl{to{transform:translateY(110vh) rotate(360deg)}}
+.cd{display:grid;grid-template-columns:repeat(auto-fit,minmax(90px,1fr));gap:12px}
+
+.cd div{background:#fff;border-radius:18px;padding:14px 4px;box-shadow:0 8px 24px #e8508c22}
+.cd b{display:block;font-size:1.8rem;color:var(--rose)}
+.next{margin-top:26px;padding:14px;border-radius:18px;background:var(--blush)}
+.tl{position:relative;padding-right:30px;text-align:right;border-right:3px dashed var(--rose)}
+.tl article{position:relative;margin-bottom:26px;background:#fff;padding:14px 18px;border-radius:16px;box-shadow:0 6px 18px #e8508c1f}
+.tl article:before{content:"💗";position:absolute;right:-48px;top:10px;font-size:1.3rem;background:var(--pale)}
+.tl h3{color:var(--rose);font-size:1.1rem}
+.al{display:grid;gap:22px}
+.al figure{background:#fff;padding:10px 10px 14px;border-radius:12px;box-shadow:0 10px 28px #e8508c2e}
+.al figure:nth-child(odd){transform:rotate(-1.5deg)}.al figure:nth-child(even){transform:rotate(1.5deg)}
+.al img,.al video{width:100%;border-radius:8px;display:block;max-height:75vh;object-fit:cover}
+figcaption{margin-top:8px}
+.rs{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.card{perspective:700px;height:130px;cursor:pointer;background:none;border:0;font:inherit}
+.card i{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;padding:10px;border-radius:16px;backface-visibility:hidden;transition:transform .6s;font-style:normal;font-size:.95rem}
+.card{position:relative}
+.card .f{background:var(--rose);color:#fff;font-size:2rem}.card .b{background:#fff;transform:rotateY(180deg);box-shadow:0 6px 18px #e8508c33}
+.card.on .f{transform:rotateY(-180deg)}.card.on .b{transform:rotateY(0)}
+.q{background:#fff;padding:14px;border-radius:16px;margin:10px 0;box-shadow:0 6px 18px #e8508c1f}
+.q.her{background:var(--blush)}.q small{display:block;color:var(--rose)}
+#letter{background:linear-gradient(#fff,#fff0f6);border:2px solid var(--blush);border-radius:26px;padding:34px 24px;text-align:right;box-shadow:0 18px 48px #e8508c40;font-size:clamp(1.25rem,4.7vw,1.65rem);line-height:2.2;white-space:pre-line;min-height:320px}
+#msg{max-width:820px}.big{font-size:2.4rem}
+#bq{font-size:6rem;height:130px;transform:scale(0);transition:transform 1.2s cubic-bezier(.2,1.6,.4,1)}
+#bq.open{transform:scale(1)}
+#ask{display:none}
+#ans{display:flex;gap:16px;justify-content:center;margin-top:18px;min-height:60px;position:relative}
+#no{background:#a7a0a6;box-shadow:none}
+#fin{display:none;font-size:1.3rem;color:var(--rose);margin-top:18px}
+.tools{display:flex;flex-direction:column;gap:12px;align-items:center;margin-top:40px}
+#mus{position:fixed;left:14px;bottom:calc(14px + env(safe-area-inset-bottom,0px));z-index:20;width:48px;height:48px;border-radius:50%;border:0;background:var(--rose);color:#fff;font-size:1.3rem;display:none}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<section id="hero"><canvas id="cv"></canvas>
+  <h1 class="script">Kyrillos &amp; Mariam</h1><p>قصتنا، بالعربي والقلب 💗</p><p id="tap">اضغطي في أي مكان عشان تشتغل الأغنية 🎵</p></section>
+
+<section><h2>من أول كلام بينا...</h2>
+  <div class="cd" id="cd"></div>
+  <div class="next">فاضل على أول شهر مع بعض: <b id="nx"></b> يوم</div></section>
+
+
+<section id="msg"><h2 class="big">رسالتي ليكي 💗</h2><div id="letter"></div></section>
+
+<section><h2>ألبومنا</h2><div class="al">
+<figure><img src="assets/p1.jpg" alt="" loading="lazy"><figcaption>ضحكتك دي بتنور الدنيا 💗</figcaption></figure>
+<figure><img src="assets/p2.jpg" alt="" loading="lazy"><figcaption>حتى الفراولة الوردي جنبك بتبقى أقل حلاوة منك</figcaption></figure>
+<figure><img src="assets/p3.jpg" alt="" loading="lazy"><figcaption>نظرة عينيكي فيها أمان الدنيا كلها</figcaption></figure>
+<figure><video id="vd" src="assets/video.mp4" poster="assets/video.jpg" controls playsinline preload="metadata" style="max-width:340px;margin:auto;object-fit:contain;background:#000"></video><figcaption>اللحظة دي مش هتتنسي</figcaption></figure>
+</div></section>
+
+<section><h2>أسباب بحبك</h2><div class="rs" id="rs"></div></section>
+
+<section><h2>كلامك ليا</h2>
+<div class="q her"><small>كلامك أنتِ</small>أنا بحبك أوي</div>
+<div class="q her"><small>كلامك أنتِ</small>أنا عايزاك بس</div>
+<div class="q">من أول ما لمحتك الدنيا نورت في عيني.</div>
+<div class="q">لما مسكتي إيدي وأنا سقعان، حسيت بدفا طالع من قلبك قبل إيدك.</div>
+<div class="q">كل ما أشوفك بحس إن الدنيا بتراضيني بيكي.</div>
+<div class="q">مش فارق معايا أي حد، أنا شايفك قدامي وبس.</div>
+<div class="q">هتعب وأخطو كل خطوة عشان نبقى لبعض بالحلال.</div>
+<div class="q">ربنا يخليكي ليا يا روحي.</div></section>
+
+
+<section><h2>قصتنا</h2><div class="tl">
+<article><h3>أول مقابلة</h3>كنت لابس أخضر، ومسكتي إيدي عشان كنت سقعان. ولحد النهارده فاكر الدفا ده.</article>
+<article><h3>تاني مقابلة</h3>إنتي لابسة أسود، وشفتك 3 مرات في يوم واحد، كأن الدنيا كلها بتراضيني بيكي.</article>
+<article><h3>الصبح</h3>من قدام البيت لحد باب المدرسة، وصورة قبل ما تدخلي.</article>
+<article><h3>بعد المدرسة</h3>استنيتك لما خلصتي، وقعدنا على البحر والجو سقعة، وحضنك كان الدفا كله.</article>
+<article><h3>بالليل</h3>قلتيلي تعالى عايزة أشوفك، وسبت كل حاجة وجيتلك.</article>
+</div></section>
+
+<section><h2>في حاجة أخيرة...</h2>
+  <button class="btn" id="open">اضغطي هنا يا روحي</button>
+  <div id="bq">💐</div><p id="bt"></p>
+  <div id="ask"><h2>تكملي معايا يا روحي؟</h2>
+    <div id="ans"><button class="btn" id="yes">أيوه 💗</button><button class="btn" id="no">لأ</button></div>
+    <p id="fin">وعد مني أفضل جنبك 💗🌹</p></div>
+  <div class="tools"><button class="btn" id="inst">ثبّتي الهدية على موبايلك</button>
+  <button class="btn" id="nt">فعّلي الإشعارات 🔔</button><small id="hint"></small></div></section>
+
+<audio id="au" src="assets/song.mp3" loop preload="auto"></audio>
+<button id="mus" aria-label="الموسيقى">🎵</button>
+
+<script>
+const $=s=>document.querySelector(s),au=$('#au');
+$('#mus').style.display='block';
+setInterval(()=>fall(['💗','🌹','✨'][Math.random()*3|0]),900);
+function startMusic(){au.play().then(()=>{$('#mus').textContent='🎵';const t=$('#tap');t&&t.remove()}).catch(()=>{})}
+startMusic();
+['pointerdown','keydown','touchstart'].forEach(ev=>addEventListener(ev,startMusic,{once:true}));
+$('#mus').onclick=()=>{au.paused?au.play():au.pause();$('#mus').textContent=au.paused?'🔇':'🎵'};
+function fall(c,x){const e=document.createElement('span');e.className='fall';e.textContent=c;e.style.left=(x??Math.random()*100)+'vw';e.style.fontSize=14+Math.random()*18+'px';e.style.animationDuration=5+Math.random()*5+'s';document.body.append(e);setTimeout(()=>e.remove(),10500)}
+// particles spelling Mariam
+const cv=$('#cv'),cx=cv.getContext('2d');let P=[];
+function setup(){
+  const w=cv.width=cv.offsetWidth,h=cv.height=cv.offsetHeight,o=document.createElement('canvas');o.width=w;o.height=h;const t=o.getContext('2d');
+  const fs=Math.min(w*0.42,230);t.font=fs+'px "Great Vibes",cursive';t.textAlign='center';t.fillStyle='#fff';t.fillText('Mariam',w/2,h*0.78);
+  const d=t.getImageData(0,0,w,h).data,g=w<500?5:4;P=[];
+  for(let y=0;y<h;y+=g)for(let x=0;x<w;x+=g)if(d[(y*w+x)*4+3]>128)P.push({x:Math.random()*w,y:Math.random()*h,tx:x,ty:y,c:Math.random()<.5?'#ffd1e3':'#fff'});
+}
+function loop(){cx.clearRect(0,0,cv.width,cv.height);for(const p of P){p.x+=(p.tx-p.x)*.05;p.y+=(p.ty-p.y)*.05;cx.fillStyle=p.c;cx.fillRect(p.x,p.y,2.2,2.2)}requestAnimationFrame(loop)}
+document.fonts.ready.then(()=>{setup();loop()});addEventListener('resize',setup);
+// counter
+const S=new Date(2026,11,3),am=(s,n)=>new Date(s.getFullYear(),s.getMonth()+n,s.getDate());
+function tick(){const n=new Date();let y=0,m=0;while(am(S,12*(y+1))<=n)y++;while(am(S,12*y+m+1)<=n)m++;
+  const r=n-am(S,12*y+m),v=[y,m,Math.floor(r/864e5),Math.floor(r/36e5)%24,Math.floor(r/6e4)%60,Math.floor(r/1e3)%60],L=['سنة','شهر','يوم','ساعة','دقيقة','ثانية'];
+  $('#cd').innerHTML=v.map((a,i)=>({a,l:L[i]})).filter((x,i)=>i>1||(i==1&&(y||m))||(i==0&&y)).map(x=>`<div><b>${x.a}</b>${x.l}</div>`).join('');
+  let t=new Date(2027,0,3);while(t<n)t=am(t,1);$('#nx').textContent=Math.ceil((t-n)/864e5)}
+tick();setInterval(tick,1000);
+// reasons
+const R=['عشان قلبك طيب من غير تصنع.','عشان فيكي دلع وحنان في نفس الوقت.','عشان قربتي مني بخطوة فيها ثقة، وده غلّبني.','عشان ضحكتك بتصلّح يومي.','عشان معاكي مش عايز حاجة تانية من الدنيا.','عشان كل يوم بيعدي بيأكدلي إنك اختياري.'];
+$('#rs').innerHTML=R.map(r=>`<button class="card"><i class="f">💗</i><i class="b">${r}</i></button>`).join('');
+document.querySelectorAll('.card').forEach(c=>c.onclick=()=>c.classList.toggle('on'));
+// letter typewriter
+const T=`يا روحي، النهارده عايز أقولك حاجة من قلبي من غير لف ولا دوران.
+أنا مش مصدق إن دنيا كاملة بقت أحلى لمجرد إنك فيها.
+فاكر إيدك لما مسكتي إيدي وأنا سقعان، وفاكر حضنك على البحر والجو برد، وفاكر إني سبت كل حاجة وجيتلك لما قلتيلي عايزة أشوفك. ولو رجع بيا الزمن هعمل نفس الحاجة ألف مرة.
+فيكي ميكس غريب بين الدلع والحنان واللطف، وبيخليني مرتاح ومطمن.
+وعد مني إني أتعب وأخطو كل خطوة عشان نبقى لبعض بالحلال، لأن مفيش أجمل من حب بيكبر في النور.
+كل سنة وإنتي أحلى حاجة في حياتي يا روحي.
+— كيرلس 💗`;
+$('#letter').innerHTML='<span id="ty"></span><span id="rest" style="visibility:hidden"></span>';$('#rest').textContent=T;
+let ti=0;new IntersectionObserver((e,o)=>{if(e[0].isIntersecting){o.disconnect();const k=setInterval(()=>{$('#ty').textContent=T.slice(0,++ti);$('#rest').textContent=T.slice(ti);if(ti>=T.length)clearInterval(k)},30)}}).observe($('#letter'));
+// surprise
+$('#open').onclick=()=>{$('#open').style.display='none';$('#bq').classList.add('open');$('#bt').textContent='الورد ده قليل عليكي 🌹';
+  for(let i=0;i<14;i++)setTimeout(()=>fall(['🌹','🌷','🌸','💗'][i%4],10+Math.random()*80),i*150);
+  setTimeout(()=>$('#ask').style.display='block',2200)};
+let nope=0;const no=$('#no');
+function dodge(){if(++nope>=4){no.textContent='أيوه 💗';no.style.cssText='';no.onclick=yes;return}
+  no.style.position='absolute';no.style.left=Math.random()*60+'%';no.style.top=(Math.random()*40-10)+'px'}
+no.onmouseenter=dodge;no.onclick=e=>{e.preventDefault();dodge()};
+function yes(){for(let i=0;i<60;i++)setTimeout(()=>fall(['🌹','💗','🌸','✨','💐'][i%5],Math.random()*100),i*60);$('#fin').style.display='block';$('#ans').style.display='none'}
+$('#yes').onclick=yes;
+const vd=$('#vd');let wasOn=false;vd.onplay=()=>{wasOn=!au.paused;au.pause()};vd.onpause=vd.onended=()=>{if(wasOn){au.play().catch(()=>{});wasOn=false}};
+// install + notifications
+let dp;addEventListener('beforeinstallprompt',e=>{e.preventDefault();dp=e});
+$('#inst').onclick=async()=>{if(dp){dp.prompt();dp=null}else $('#hint').textContent='من قائمة المتصفح ⋮ اختاري "Add to Home screen" أو "تثبيت التطبيق".'};
+$('#nt').onclick=async()=>{if(!('Notification' in window))return $('#hint').textContent='المتصفح ده مش بيدعم الإشعارات.';
+  if(await Notification.requestPermission()==='granted'){const r=await navigator.serviceWorker.ready;r.showNotification('كيرلس بيقولك 💗',{body:'كل سنة وإنتي طيبة يا روحي 💗',icon:'icon-192.png',badge:'icon-192.png',dir:'rtl',lang:'ar'})}};
+if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js');
+</script>
+</body>
+</html>
